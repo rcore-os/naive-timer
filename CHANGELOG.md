@@ -6,6 +6,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Timer cancellation: [`Timer::add`](https://docs.rs/naive-timer/latest/naive_timer/struct.Timer.html#method.add)
+  now returns a `TimerHandle`, and `Timer::cancel` removes the entry
+  eagerly so the callback never fires.
+
+### Changed
+
+- **Breaking**: `Timer::add` returns `TimerHandle` instead of `()`.
+
 ## [0.2.0] - 2021-08-08
 
 ### Changed
